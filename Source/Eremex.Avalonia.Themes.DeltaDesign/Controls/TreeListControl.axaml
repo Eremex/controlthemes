@@ -154,6 +154,7 @@
     <ControlTheme x:Key="{x:Type mxtl:TreeListControl}" TargetType="mxtl:TreeListControl">
         <Setter Property="HeaderPanelMinHeight" Value="{DynamicResource DataControlHeaderPanelMinHeight}" />
         <Setter Property="RowMinHeight" Value="{DynamicResource DataControlRowMinHeight}" />
+        <Setter Property="TotalSummaryPanelMinHeight" Value="{DynamicResource DataControlTotalSummaryPanelMinHeight}" />
         <Setter Property="RowLevelIndent" Value="22" />
         <Setter Property="Focusable" Value="True" />
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />

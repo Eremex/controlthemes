@@ -2,14 +2,27 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:controls="clr-namespace:Eremex.AvaloniaUI.Controls;assembly=Eremex.Avalonia.Controls">
     <!-- Add Resources Here -->
+    <Thickness x:Key="MxLargeShadowMargin">30</Thickness>
+    <Thickness x:Key="MxSmallShadowMargin">10</Thickness>
+    <Thickness x:Key="MxExtraSmallShadowMargin">10</Thickness>
+
     <ControlTemplate x:Key="MxLargeShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
-        <ContentPresenter Content="{TemplateBinding Content}" Margin="30"/>
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxLargeShadowMargin}"/>
     </ControlTemplate>
     <ControlTemplate x:Key="MxSmallShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
-        <ContentPresenter Content="{TemplateBinding Content}" Margin="10"/>
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxSmallShadowMargin}"/>
     </ControlTemplate>
     <ControlTemplate x:Key="MxExtraSmallShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
-        <ContentPresenter Content="{TemplateBinding Content}" Margin="10"/>
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxExtraSmallShadowMargin}"/>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxSmallNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxSmallShadowMargin}"/>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxExtraSmallNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxExtraSmallShadowMargin}"/>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxLargeNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxLargeShadowMargin}"/>
     </ControlTemplate>
     <ControlTemplate x:Key="MxNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
         <ContentPresenter Content="{TemplateBinding Content}"/>

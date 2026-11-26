@@ -41,13 +41,14 @@
 
     <x:Double x:Key="DataControlHeaderPanelMinHeight">28</x:Double>
     <x:Double x:Key="DataControlRowMinHeight">29</x:Double>
+    <x:Double x:Key="DataControlTotalSummaryPanelMinHeight">28</x:Double>
+    <x:Double x:Key="DataControlGroupSummaryRowMinHeight">29</x:Double>
     <Thickness x:Key="DataControlColumnHeaderPadding">6</Thickness>
     <Thickness x:Key="DataControlColumnHeaderFilterButtonPadding">6</Thickness>
     <Thickness x:Key="DataControlFooterPadding">0,6,6,6</Thickness>
     <Thickness x:Key="DataControlFooterButtonPadding">6</Thickness>
     <Thickness x:Key="DataControlFooterEditorTitlePadding">0,8</Thickness>
     <Thickness x:Key="DataControlFooterEditorPadding">0,8,0,0</Thickness>
-    <Thickness x:Key="DataControlFooterEditorButtonPadding">16,8</Thickness>
 
     <Thickness x:Key="DataGridGroupPanelPadding">0,10</Thickness>
 
@@ -56,6 +57,12 @@
 
     <Thickness x:Key="ControlMargin">2</Thickness>
     <Thickness x:Key="ControlMarginTopBottom">0,2</Thickness>
+
+    <Thickness x:Key="WindowPadding">16,12</Thickness>
+    <Thickness x:Key="WindowPaddingReduced">12, 8</Thickness>
+    <Thickness x:Key="DialogFooterPadding">12, 4</Thickness>
+
+    <Thickness x:Key="LayoutItemMargin">4</Thickness>
 
     <x:Double x:Key="MxTabItemMinHeight">28</x:Double>
     <x:Double x:Key="MxTabItemSelectedMinHeight">29</x:Double>
@@ -77,5 +84,97 @@
     <x:Double x:Key="MxWindowHeaderMinHeight">16</x:Double>
     <x:Double x:Key="MxWindowFontSize">12</x:Double>
     <x:Double x:Key="MxWindowHeaderLineHeight">16</x:Double>
+
+    <Thickness x:Key="DockPanePadding">8,6</Thickness>
+    <Thickness x:Key="DockPaneHeaderMargin">0</Thickness>
+    <x:Double x:Key="DockPaneHeaderMinHeight">32</x:Double>
+    <x:Double x:Key="DockButtonSize">28</x:Double>
+    <Thickness x:Key="DockFloatGroupCaptionPadding">4</Thickness>
+    <x:Double x:Key="DockDocumentSwitcherMinHeight">32</x:Double>
+    <Thickness x:Key="DockDocumentSwitcherDescriptionPadding">8,8,8,4</Thickness>
+    <Thickness x:Key="DockDocumentSwitcherFooterPadding">8</Thickness>
+
+    <!-- Toolbars and popup menus -->
+    <CornerRadius x:Key="ToolbarCornerRadius">6</CornerRadius>
+    <CornerRadius x:Key="ToolbarCornerRadiusLeft">6,0,0,6</CornerRadius>
+    <CornerRadius x:Key="ToolbarCornerRadiusRight">0,6,6,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarCornerRadiusTop">6,6,0,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarCornerRadiusBottom">0,0,6,6</CornerRadius>
+    <CornerRadius x:Key="ToolbarOuterCornerRadius">7</CornerRadius>
+    <CornerRadius x:Key="ToolbarOuterCornerRadiusLeft">7,0,0,7</CornerRadius>
+    <CornerRadius x:Key="ToolbarOuterCornerRadiusRight">0,7,7,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarOuterCornerRadiusTop">7,7,0,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarOuterCornerRadiusBottom">0,0,7,7</CornerRadius>
+    <CornerRadius x:Key="ToolbarItemCornerRadius">4</CornerRadius>
+    <CornerRadius x:Key="ToolbarItemCornerRadiusLeft">4,0,0,4</CornerRadius>
+    <CornerRadius x:Key="ToolbarItemCornerRadiusRight">0,4,4,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarItemCornerRadiusTop">4,4,0,0</CornerRadius>
+    <CornerRadius x:Key="ToolbarItemCornerRadiusBottom">0,0,4,4</CornerRadius>
+    <Thickness x:Key="ToolbarItemBorderThickness">1</Thickness>
+    <Thickness x:Key="ToolbarItemBorderThicknessLeft">1,1,0,1</Thickness>
+    <Thickness x:Key="ToolbarItemBorderThicknessRight">0,1,1,1</Thickness>
+    <Thickness x:Key="ToolbarItemBorderThicknessTop">1,1,1,0</Thickness>
+    <Thickness x:Key="ToolbarItemBorderThicknessBottom">1,0,1,1</Thickness>
+    <Thickness x:Key="ToolbarContainerBorderThickness">1</Thickness>
+    <Thickness x:Key="ToolbarContainerBorderThicknessLeft">1,0,0,0</Thickness>
+    <Thickness x:Key="ToolbarContainerBorderThicknessRight">0,0,1,0</Thickness>
+    <Thickness x:Key="ToolbarContainerBorderThicknessTop">0,1,0,0</Thickness>
+    <Thickness x:Key="ToolbarContainerBorderThicknessBottom">0,0,0,1</Thickness>
+    <Thickness x:Key="ToolbarSeparatorMarginHorizontal">4,5,4,5</Thickness>
+    <Thickness x:Key="ToolbarSeparatorMarginVertical">5,4,5,4</Thickness>
+    <Thickness x:Key="ToolbarSeparatorMarginInMenu">2</Thickness>
+    <Thickness x:Key="PopupMenuHeaderPadding">8,5,8,5</Thickness>
+    <Thickness x:Key="ToolbarItemGlyphMargin">6</Thickness>
+    <Thickness x:Key="ToolbarItemContentMargin">8,6,8,6</Thickness>
+    <Thickness x:Key="ToolbarItemArrowMargin">6</Thickness>
+    <Thickness x:Key="PopupMenuScrollButtonPadding">5</Thickness>
+    <Thickness x:Key="ToolbarItemLeftContentMargin">8,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemRightContentMargin">0,6,8,6</Thickness>
+    <Thickness x:Key="ToolbarItemGlyphMarginWithCheckBoxLeft">3,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemGlyphMarginWithCheckBoxRight">6,6,3,6</Thickness>
+    <Thickness x:Key="ToolbarItemContentMarginWithCheckBoxLeft">3,6,8,6</Thickness>
+    <Thickness x:Key="ToolbarItemContentMarginWithCheckBoxRight">8,6,3,6</Thickness>
+    <Thickness x:Key="ToolbarItemLeftContentMarginWithCheckBoxLeft">3,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemRightContentMarginWithCheckBoxLeft">0,6,8,6</Thickness>
+    <Thickness x:Key="ToolbarItemLeftContentMarginWithCheckBoxRight">8,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemRightContentMarginWithCheckBoxRight">0,6,3,6</Thickness>
+    <Thickness x:Key="ToolbarItemBottomContentMargin">8,0,8,6</Thickness>
+    <Thickness x:Key="ToolbarItemLeftContentArrowMargin">6,6,2,6</Thickness>
+    <Thickness x:Key="ToolbarItemRightContentArrowMargin">2,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemBottomContentArrowMargin">6,2,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemTopContentArrowMargin">6,6,6,2</Thickness>
+    <Thickness x:Key="ToolbarItemContentCenterArrowBottomMargin">6,0,6,2</Thickness>
+    <Thickness x:Key="ToolbarItemContentCenterArrowLeftMargin">0,6,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemArrowLeftContentBottomMargin">2,0,6,6</Thickness>
+    <Thickness x:Key="ToolbarItemContentRightArrowBottomMargin">0,6,6,2</Thickness>
+    <Thickness x:Key="ToolbarItemContentCenterArrowRightMargin">0,6,2,6</Thickness>
+    <Thickness x:Key="ToolbarItemContentBottomArrowRightMargin">6,0,2,6</Thickness>
+    <Thickness x:Key="ToolbarItemGlyphInMenuMargin">5</Thickness>
+    <Thickness x:Key="ToolbarItemContentInMenuMargin">5</Thickness>
+    <Thickness x:Key="ToolbarItemContentNoGlyphInMenuMargin">18,5,18,5</Thickness>
+    <Thickness x:Key="ToolbarItemArrowInMenuMargin">5</Thickness>
+    <Thickness x:Key="ToolbarItemShortcutInMenuMargin">5</Thickness>
+    <Thickness x:Key="ToolbarContainerPadding">4,2,4,2</Thickness>
+    <Thickness x:Key="ToolbarContainerPaddingTop">4,2,4,2</Thickness>
+    <Thickness x:Key="ToolbarContainerPaddingBottom">0,5,0,4</Thickness>
+    <Thickness x:Key="ToolbarContainerPaddingLeft">4,0,5,0</Thickness>
+    <Thickness x:Key="ToolbarContainerPaddingRight">5,0,4,0</Thickness>
+    <Thickness x:Key="ToolbarContainerPaddingFloating">1,2,1,2</Thickness>
+    <Thickness x:Key="ToolbarItemDragPopupPadding">6,5,6,5</Thickness>
+    <Thickness x:Key="PopupMenuHeaderControlBorderThickness">0</Thickness>
+    <Thickness x:Key="PopupContentPadding">5,4,5,4</Thickness>
+    <Thickness x:Key="EditorContentPaddingInPopupMenu">8,3,8,3</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemVerticalFirst">12,12,12,0</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemVerticalCenter">12,12,12,0</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemVerticalLast">12</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemHorizontalFirst">12,12,0,12</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemHorizontalCenter">12,12,0,12</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItemHorizontalLast">12</Thickness>
+    <Thickness x:Key="MxCustomizationLayoutItem">12</Thickness>
+    <x:Double x:Key="ToolbarCustomizationButtonMinSize">16</x:Double>
+    <x:Double x:Key="ToolbarBorderMinSize">22</x:Double>
+    <x:Double x:Key="ToolbarEditorMinHeight">26</x:Double>
+    <x:Double x:Key="ToolbarControlMinSize">6</x:Double>
+    <x:Double x:Key="ToolbarPopupEditorMinHeight">24</x:Double>
 
 </ResourceDictionary>

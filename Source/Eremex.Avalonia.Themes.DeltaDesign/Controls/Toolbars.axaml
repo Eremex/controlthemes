@@ -15,78 +15,6 @@
     <ResourceDictionary.MergedDictionaries>
         <ResourceDictionary>
             <x:Double x:Key="ToolbarFontSize">12</x:Double>
-            <CornerRadius x:Key="ToolbarCornerRadius">6</CornerRadius>
-            <CornerRadius x:Key="ToolbarCornerRadiusLeft">6,0,0,6</CornerRadius>
-            <CornerRadius x:Key="ToolbarCornerRadiusRight">0,6,6,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarCornerRadiusTop">6,6,0,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarCornerRadiusBottom">0,0,6,6</CornerRadius>
-
-            <CornerRadius x:Key="ToolbarOuterCornerRadius">7</CornerRadius>
-            <CornerRadius x:Key="ToolbarOuterCornerRadiusLeft">7,0,0,7</CornerRadius>
-            <CornerRadius x:Key="ToolbarOuterCornerRadiusRight">0,7,7,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarOuterCornerRadiusTop">7,7,0,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarOuterCornerRadiusBottom">0,0,7,7</CornerRadius>
-
-            <CornerRadius x:Key="ToolbarItemCornerRadius">4</CornerRadius>
-            <CornerRadius x:Key="ToolbarItemCornerRadiusLeft">4,0,0,4</CornerRadius>
-            <CornerRadius x:Key="ToolbarItemCornerRadiusRight">0,4,4,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarItemCornerRadiusTop">4,4,0,0</CornerRadius>
-            <CornerRadius x:Key="ToolbarItemCornerRadiusBottom">0,0,4,4</CornerRadius>
-
-            <Thickness x:Key="ToolbarItemBorderThickness">1</Thickness>
-            <Thickness x:Key="ToolbarItemBorderThicknessLeft">1,1,0,1</Thickness>
-            <Thickness x:Key="ToolbarItemBorderThicknessRight">0,1,1,1</Thickness>
-            <Thickness x:Key="ToolbarItemBorderThicknessTop">1,1,1,0</Thickness>
-            <Thickness x:Key="ToolbarItemBorderThicknessBottom">1,0,1,1</Thickness>
-
-            <Thickness x:Key="ToolbarContainerBorderThickness">1</Thickness>
-            <Thickness x:Key="ToolbarContainerBorderThicknessLeft">1,0,0,0</Thickness>
-            <Thickness x:Key="ToolbarContainerBorderThicknessRight">0,0,1,0</Thickness>
-            <Thickness x:Key="ToolbarContainerBorderThicknessTop">0,1,0,0</Thickness>
-            <Thickness x:Key="ToolbarContainerBorderThicknessBottom">0,0,0,1</Thickness>
-
-            <Thickness x:Key="ToolbarSeparatorMarginHorizontal">4,5,4,5</Thickness>
-            <Thickness x:Key="ToolbarSeparatorMarginVertical">5,4,5,4</Thickness>
-            <Thickness x:Key="ToolbarSeparatorMarginInMenu">2</Thickness>
-
-            <Thickness x:Key="PopupMenuHeaderPadding">8,5,8,5</Thickness>
-            <Thickness x:Key="ToolbarItemGlyphMargin">6</Thickness>
-            <Thickness x:Key="ToolbarItemContentMargin">8,6,8,6</Thickness>
-            
-            <Thickness x:Key="ToolbarItemArrowMargin">6</Thickness>
-            <Thickness x:Key="PopupMenuScrollButtonPadding">5</Thickness>
-            
-            <Thickness x:Key="ToolbarItemLeftContentMargin">8,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemRightContentMargin">0,6,8,6</Thickness>
-            
-            <Thickness x:Key="ToolbarItemGlyphMarginWithCheckBoxLeft">3,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemGlyphMarginWithCheckBoxRight">6,6,3,6</Thickness>
-            <Thickness x:Key="ToolbarItemContentMarginWithCheckBoxLeft">3,6,8,6</Thickness>
-            <Thickness x:Key="ToolbarItemContentMarginWithCheckBoxRight">8,6,3,6</Thickness>
-            <Thickness x:Key="ToolbarItemLeftContentMarginWithCheckBoxLeft">3,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemRightContentMarginWithCheckBoxLeft">0,6,8,6</Thickness>
-            <Thickness x:Key="ToolbarItemLeftContentMarginWithCheckBoxRight">8,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemRightContentMarginWithCheckBoxRight">0,6,3,6</Thickness>
-            
-            <Thickness x:Key="ToolbarItemBottomContentMargin">8,0,8,6</Thickness>
-            
-            <Thickness x:Key="ToolbarItemLeftContentArrowMargin">6,6,2,6</Thickness>
-            <Thickness x:Key="ToolbarItemRightContentArrowMargin">2,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemBottomContentArrowMargin">6,2,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemTopContentArrowMargin">6,6,6,2</Thickness>
-            
-            <Thickness x:Key="ToolbarItemContentCenterArrowBottomMargin">6,0,6,2</Thickness>
-            <Thickness x:Key="ToolbarItemContentCenterArrowLeftMargin">0,6,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemArrowLeftContentBottomMargin">2,0,6,6</Thickness>
-            <Thickness x:Key="ToolbarItemContentRightArrowBottomMargin">0,6,6,2</Thickness>
-            <Thickness x:Key="ToolbarItemContentCenterArrowRightMargin">0,6,2,6</Thickness>
-            <Thickness x:Key="ToolbarItemContentBottomArrowRightMargin">6,0,2,6</Thickness>
-            
-            <Thickness x:Key="ToolbarItemGlyphInMenuMargin">5</Thickness>
-            <Thickness x:Key="ToolbarItemContentInMenuMargin">5</Thickness>
-            <Thickness x:Key="ToolbarItemContentNoGlyphInMenuMargin">18,5,18,5</Thickness>
-            <Thickness x:Key="ToolbarItemArrowInMenuMargin">5</Thickness>
-            <Thickness x:Key="ToolbarItemShortcutInMenuMargin">5</Thickness>
 
             <Thickness x:Key="RibbonItemSmallOnlyGlyphMargin">5</Thickness>
             <Thickness x:Key="RibbonItemSmallOnlyContentMargin">5</Thickness>
@@ -108,31 +36,9 @@
             <Thickness x:Key="RibbonItemSmallArrowMargin">5</Thickness>
             <Thickness x:Key="RibbonItemSmallLeftGlyphArrowMargin">5,5,0,5</Thickness>
             <Thickness x:Key="RibbonItemSmallRightContentArrowMargin">5,5,5,5</Thickness>
-            
-            <Thickness x:Key="ToolbarContainerPadding">4,2,4,2</Thickness>
-            <Thickness x:Key="ToolbarContainerPaddingTop">4,2,4,2</Thickness>
-            <Thickness x:Key="ToolbarContainerPaddingBottom">0,5,0,4</Thickness>
-            <Thickness x:Key="ToolbarContainerPaddingLeft">4,0,5,0</Thickness>
-            <Thickness x:Key="ToolbarContainerPaddingRight">5,0,4,0</Thickness>
-            <Thickness x:Key="ToolbarContainerPaddingFloating">1,2,1,2</Thickness>
-
-            <Thickness x:Key="ToolbarItemDragPopupPadding">6,5,6,5</Thickness>
-
-            <Thickness x:Key="PopupMenuHeaderControlBorderThickness">0</Thickness>
-            
-            <Thickness x:Key="PopupContentPadding">5,4,5,4</Thickness>
-            <Thickness x:Key="EditorContentPaddingInPopupMenu">8,3,8,3</Thickness>
 
             <Thickness x:Key="MxPopupShadowMargin">10,10,10,10</Thickness>
-            <Thickness x:Key="MxCustomizationLayoutItemVerticalFirst">12,12,12,0</Thickness>
-            <Thickness x:Key="MxCustomizationLayoutItemVerticalCenter">12,12,12,0</Thickness>
-            <Thickness x:Key="MxCustomizationLayoutItemVerticalLast">12</Thickness>
 
-            <Thickness x:Key="MxCustomizationLayoutItemHorizontalFirst">12,12,0,12</Thickness>
-            <Thickness x:Key="MxCustomizationLayoutItemHorizontalCenter">12,12,0,12</Thickness>
-            <Thickness x:Key="MxCustomizationLayoutItemHorizontalLast">12</Thickness>
-
-            <Thickness x:Key="MxCustomizationLayoutItem">12</Thickness>
             <system:Double x:Key="KeyTipFilteredOpacity">0.4</system:Double>
             
             <system:Double x:Key="ToolTipTextOpacity">0.6</system:Double>
@@ -315,25 +221,25 @@
             <!-- End ToolbarCustomizationButton -->
 
             <ControlTemplate x:Key="MxToolbarBorderTemplate">
-                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="22" Padding="1">
+                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="{DynamicResource ToolbarBorderMinSize}" Padding="1">
                     <ContentPresenter Content="{Binding Path=Content, RelativeSource={RelativeSource TemplatedParent}}" />
                 </Border>
             </ControlTemplate>
 
             <ControlTemplate x:Key="MxToolbarBorderTemplateNoBorder">
-                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="22" Padding="1">
+                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="{DynamicResource ToolbarBorderMinSize}" Padding="1">
                     <ContentPresenter Content="{Binding Path=Content, RelativeSource={RelativeSource TemplatedParent}}" />
                 </Border>
             </ControlTemplate>
 
             <ControlTemplate x:Key="MxToolbarBorderTemplateVertical">
-                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinWidth="22" Padding="1">
+                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinWidth="{DynamicResource ToolbarBorderMinSize}" Padding="1">
                     <ContentPresenter Content="{Binding Path=Content, RelativeSource={RelativeSource TemplatedParent}}" />
                 </Border>
             </ControlTemplate>
 
             <ControlTemplate x:Key="MxToolbarBorderTemplateFloating">
-                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="22" Padding="1">
+                <Border HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="{DynamicResource ToolbarBorderMinSize}" Padding="1">
                     <ContentPresenter Content="{Binding Path=Content, RelativeSource={RelativeSource TemplatedParent}}" />
                 </Border>
             </ControlTemplate>
@@ -388,7 +294,7 @@
         </Setter>
 
         <Style Selector="^/template/controls|ShadowControl">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
         </Style>
 
         <Style Selector="^/template/TextBlock#PART_Caption">
@@ -407,7 +313,7 @@
 
         <Style Selector="^/template/Border#PART_ContentBorder">
             <Setter Property="BorderThickness" Value="{DynamicResource ToolbarFloatingWindowClientControlBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadiusBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadiusBottom}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/On Tertiary/Strong}" />
         </Style>
         
@@ -421,7 +327,7 @@
                 <Setter.Value>
                     <ControlTemplate>
                         <Border BorderThickness="{DynamicResource ToolbarFloatingWindowClientControlCaptionThickness}"
-                                CornerRadius="{StaticResource ToolbarCornerRadiusTop}"
+                                CornerRadius="{DynamicResource ToolbarCornerRadiusTop}"
                                 BorderBrush="{DynamicResource Outline/Neutral/On Tertiary/Strong}"
                                 Background="{DynamicResource Fill/Neutral/Primary/Hover}"
                                 x:Name="PART_CaptionBorder">
@@ -441,7 +347,7 @@
         <Setter Property="Template">
             <ControlTemplate>
                 <Border Background="Transparent">
-                    <Border Width="1" Margin="{StaticResource ToolbarSeparatorMarginHorizontal}"
+                    <Border Width="1" Margin="{DynamicResource ToolbarSeparatorMarginHorizontal}"
                             HorizontalAlignment="Left"
                             VerticalAlignment="Stretch"
                             Background="{DynamicResource Outline/Neutral/Transparent/Strong}" />
@@ -453,7 +359,7 @@
             <Setter Property="Template">
                 <ControlTemplate>
                     <Border Background="Transparent">
-                        <Border Height="1" Margin="{StaticResource ToolbarSeparatorMarginVertical}"
+                        <Border Height="1" Margin="{DynamicResource ToolbarSeparatorMarginVertical}"
                                 HorizontalAlignment="Stretch" VerticalAlignment="Top"
                                 Background="{DynamicResource Outline/Neutral/Transparent/Strong}" />
                     </Border>
@@ -465,7 +371,7 @@
             <Setter Property="Template">
                 <ControlTemplate>
                     <Border Background="Transparent">
-                        <Border Height="1" Margin="{StaticResource ToolbarSeparatorMarginVertical}"
+                        <Border Height="1" Margin="{DynamicResource ToolbarSeparatorMarginVertical}"
                                 HorizontalAlignment="Stretch" VerticalAlignment="Top"
                                 Background="{DynamicResource Outline/Neutral/Transparent/Strong}" />
                     </Border>
@@ -478,7 +384,7 @@
                 <ControlTemplate>
                     <Border Background="Transparent">
                         <Border Height="1" HorizontalAlignment="Stretch" VerticalAlignment="Top"
-                                Margin="{StaticResource ToolbarSeparatorMarginInMenu}"
+                                Margin="{DynamicResource ToolbarSeparatorMarginInMenu}"
                                 Background="{DynamicResource Outline/Neutral/Transparent/Strong}" />
                     </Border>
                 </ControlTemplate>
@@ -506,11 +412,11 @@
         </Setter>
 
         <Style Selector="^/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource PopupMenuHeaderControlBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarOuterCornerRadiusTop}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource PopupMenuHeaderControlBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarOuterCornerRadiusTop}" />
             <Setter Property="Background" Value="{DynamicResource Fill/Neutral/Primary/Hover}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Light}" />
-            <Setter Property="Padding" Value="{StaticResource PopupMenuHeaderPadding}" />
+            <Setter Property="Padding" Value="{DynamicResource PopupMenuHeaderPadding}" />
         </Style>
     </ControlTheme>
 
@@ -523,300 +429,300 @@
         <Setter Property="DropDownArrowVerticalAlignment" Value="Center" />
         <Setter Property="ItemShortcutVerticalAlignment" Value="Center" />
         <Setter Property="ItemShortcutHorizontalAlignment" Value="Right" />
-        <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-        <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-        <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+        <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+        <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+        <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         <Setter Property="EditorMargin" Value="1" />
 
         <!-- Only Content -->
         <Style Selector="^.LayoutContent">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentMargin}" />
         </Style>
 
         <!-- Only Glyph -->
         <Style Selector="^.LayoutGlyph">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
         </Style>
 
         <!-- Glyph <> Content -->
         <Style
             Selector="^.LayoutGlyphLeftContentRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentLeftGlyphRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopContentBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemBottomContentMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemBottomContentMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopGlyphBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemBottomContentMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemBottomContentMargin}" />
         </Style>
 
         <!-- Glyph Split Arrow -->
         <Style Selector="^.LayoutGlyphLeftSplitArrowRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopSplitArrowBottom">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutSplitArrowLeftGlyphRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- Content SplitArrow -->
         <Style Selector="^.LayoutContentLeftSplitArrowRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopSplitArrowBottom">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutSplitArrowLeftContentRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- Glyph Arrow -->
         <Style Selector="^.LayoutGlyphLeftArrowRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopArrowBottom">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemBottomContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemBottomContentArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutArrowLeftGlyphRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- Content Arrow -->
         <Style Selector="^.LayoutContentLeftArrowRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopArrowBottom">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemBottomContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemBottomContentArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutArrowLeftContentRight">
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
         </Style>
 
         <!-- Glyph <> Content Split Arrow -->
         <Style Selector="^.LayoutGlyphLeftContentCenterSplitArrowRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentLeftGlyphCenterSplitArrowRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopContentBottomSplitArrowRight">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentBottomArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentBottomArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopGlyphBottomSplitArrowRight">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentBottomArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentBottomArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- SplitArrow Glyph <> Content -->
         <Style Selector="^.LayoutSplitArrowLeftGlyphCenterContentRight">
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowLeftMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowLeftMargin}" />
         </Style>
 
         <Style Selector="^.LayoutSplitArrowLeftContentCenterGlyphRight">
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowLeftMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowLeftMargin}" />
         </Style>
 
         <Style Selector="^.LayoutSplitArrowLeftGlyphTopContentBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemArrowLeftContentBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemArrowLeftContentBottomMargin}" />
         </Style>
 
         <Style Selector="^.LayoutSplitArrowLeftContentTopGlyphBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemArrowLeftContentBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemArrowLeftContentBottomMargin}" />
         </Style>
 
         <!-- Glyph <> Content -->
         <!--  SplitArrow -->
         <Style Selector="^.LayoutGlyphLeftContentRightSplitArrowBottom">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentRightArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentRightArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style
             Selector="^.LayoutContentLeftGlyphRightSplitArrowBottom">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentRightArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentRightArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopContentCenterSplitArrowBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopGlyphCenterSplitArrowBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- Glyph <> Content Arrow -->
         <Style Selector="^.LayoutGlyphLeftContentCenterArrowRight">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentLeftGlyphCenterArrowRight">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopContentBottomArrowRight">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentBottomArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentBottomArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopGlyphBottomArrowRight">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentBottomArrowRightMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentBottomArrowRightMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <!-- Arrow Glyph <> Content -->
         <Style Selector="^.LayoutArrowLeftGlyphCenterContentRight">
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowLeftMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowLeftMargin}" />
         </Style>
 
         <Style Selector="^.LayoutArrowLeftContentCenterGlyphRight">
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowLeftMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowLeftMargin}" />
         </Style>
 
         <Style Selector="^.LayoutArrowLeftGlyphTopContentBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemArrowLeftContentBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemArrowLeftContentBottomMargin}" />
         </Style>
 
         <Style Selector="^.LayoutArrowLeftContentTopGlyphBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemArrowLeftContentBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemArrowLeftContentBottomMargin}" />
         </Style>
 
         <!-- Glyph <> Content -->
         <!--  Arrow -->
         <Style Selector="^.LayoutGlyphLeftContentRightArrowBottom">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentRightArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentRightArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentLeftGlyphRightArrowBottom">
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemTopContentArrowMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentRightArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemTopContentArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentRightArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutGlyphTopContentCenterArrowBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentCenterArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentCenterArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutContentTopGlyphCenterArrowBottom">
             <Setter Property="GlyphHorizontalAlignment" Value="Center" />
             <Setter Property="ContentHorizontalAlignment" Value="Center" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemContentCenterArrowBottomMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemContentCenterArrowBottomMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowMargin}" />
         </Style>
 
         <Style Selector="^.LayoutInMenu">
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphInMenuMargin}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentInMenuMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowInMenuMargin}" />
-            <Setter Property="ItemShortcutMargin" Value="{StaticResource ToolbarItemShortcutInMenuMargin}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphInMenuMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentInMenuMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowInMenuMargin}" />
+            <Setter Property="ItemShortcutMargin" Value="{DynamicResource ToolbarItemShortcutInMenuMargin}" />
         </Style>
 
         <Style Selector="^.LayoutInMenuNoGlyph">
             <Setter Property="GlyphMargin" Value="0" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentNoGlyphInMenuMargin}" />
-            <Setter Property="DropDownArrowMargin" Value="{StaticResource ToolbarItemArrowInMenuMargin}" />
-            <Setter Property="ItemShortcutMargin" Value="{StaticResource ToolbarItemShortcutInMenuMargin}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentNoGlyphInMenuMargin}" />
+            <Setter Property="DropDownArrowMargin" Value="{DynamicResource ToolbarItemArrowInMenuMargin}" />
+            <Setter Property="ItemShortcutMargin" Value="{DynamicResource ToolbarItemShortcutInMenuMargin}" />
         </Style>
 
         <!-- ButtonItem -->
@@ -1012,58 +918,58 @@
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=Before].LayoutContent, ^[CheckBoxStyle=RadioButton][CheckBoxAlignment=Before].LayoutContent">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentMarginWithCheckBoxLeft}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentMarginWithCheckBoxLeft}" />
         </Style>
 
         <!-- Only Glyph -->
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=Before].LayoutGlyph,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=Before].LayoutGlyph">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMarginWithCheckBoxLeft}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMarginWithCheckBoxLeft}" />
         </Style>
         
         <!-- Only Content -->
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=After].LayoutContent,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=After].LayoutContent">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemContentMarginWithCheckBoxRight}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemContentMarginWithCheckBoxRight}" />
         </Style>
 
         <!-- Only Glyph -->
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=After].LayoutGlyph,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=After].LayoutGlyph">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemGlyphMarginWithCheckBoxRight}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemGlyphMarginWithCheckBoxRight}" />
         </Style>
 
         <!-- Glyph <> Content -->
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=Before].LayoutGlyphLeftContentRight,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=Before].LayoutGlyphLeftContentRight">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentMarginWithCheckBoxLeft}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentMarginWithCheckBoxLeft}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentMarginWithCheckBoxLeft}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentMarginWithCheckBoxLeft}" />
         </Style>
 
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=Before].LayoutContentLeftGlyphRight,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=Before].LayoutContentLeftGlyphRight">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentMarginWithCheckBoxLeft}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentMarginWithCheckBoxLeft}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentMarginWithCheckBoxLeft}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentMarginWithCheckBoxLeft}" />
         </Style>
         
         <!-- Glyph <> Content -->
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=After].LayoutGlyphLeftContentRight,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=After].LayoutGlyphLeftContentRight">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemLeftContentMarginWithCheckBoxRight}" />
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemRightContentMarginWithCheckBoxRight}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemLeftContentMarginWithCheckBoxRight}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemRightContentMarginWithCheckBoxRight}" />
         </Style>
 
         <Style Selector="^[CheckBoxStyle=CheckBox][CheckBoxAlignment=After].LayoutContentLeftGlyphRight,^[CheckBoxStyle=RadioButton][CheckBoxAlignment=After].LayoutContentLeftGlyphRight">
             <Setter Property="Background" Value="Transparent"/>
             <Setter Property="IsHitTestVisible" Value="True"/>
-            <Setter Property="ContentMargin" Value="{StaticResource ToolbarItemLeftContentMarginWithCheckBoxRight}" />
-            <Setter Property="GlyphMargin" Value="{StaticResource ToolbarItemRightContentMarginWithCheckBoxRight}" />
+            <Setter Property="ContentMargin" Value="{DynamicResource ToolbarItemLeftContentMarginWithCheckBoxRight}" />
+            <Setter Property="GlyphMargin" Value="{DynamicResource ToolbarItemRightContentMarginWithCheckBoxRight}" />
         </Style>
         
         <!-- CheckItem -->
@@ -1072,107 +978,107 @@
     <ControlTheme x:Key="{x:Type mxti:ToolbarItemBorderControl}" TargetType="mxti:ToolbarItemBorderControl">
         <!-- ToolbarItemBorderControl Button -->
         <Style Selector="^.Button/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="Background" Value="Transparent" />
         </Style>
 
         <Style Selector="^.Button:main-menu/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="Background" Value="Transparent" />
         </Style>
 
         <Style Selector="^.Button:menu/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="Background" Value="Transparent" />
         </Style>
 
         <Style Selector="^.StaticText/template/Border#PART_Border">
             <Setter Property="Margin" Value="1" />
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         </Style>
 
         <Style Selector="^.StaticText:main-menu/template/Border#PART_Border">
             <Setter Property="Margin" Value="1" />
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         </Style>
 
         <Style Selector="^.StaticText:menu/template/Border#PART_Border">
             <Setter Property="Margin" Value="1" />
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThickness}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThickness}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         </Style>
 
         <!-- Border For Dock = Top | Bottom -->
         <Style Selector="^.Button:right/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessRight}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusRight}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessRight}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusRight}" />
         </Style>
 
         <Style Selector="^.Button:left/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessLeft}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusLeft}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessLeft}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusLeft}" />
         </Style>
 
         <Style Selector="^.Button:bottom/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessBottom}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusBottom}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusBottom}" />
         </Style>
 
         <Style Selector="^.Button:top/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessTop}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusTop}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessTop}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusTop}" />
         </Style>
         <!-- End Border For Dock = Top | Bottom -->
 
         <!-- Border For Dock = Left -->
         <Style Selector="^.Button.DockLeft:right/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessBottom}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusBottom}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusBottom}" />
         </Style>
 
         <Style Selector="^.Button.DockLeft:left/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessTop}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusTop}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessTop}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusTop}" />
         </Style>
 
         <Style Selector="^.Button.DockLeft:bottom/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessLeft}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusLeft}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessLeft}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusLeft}" />
         </Style>
 
         <Style Selector="^.Button.DockLeft:top/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessRight}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusRight}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessRight}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusRight}" />
         </Style>
         <!-- End Border For Dock = Left -->
 
         <!-- Border For Dock = Right -->
         <Style Selector="^.Button.DockRight:right/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessBottom}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusBottom}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusBottom}" />
         </Style>
 
         <Style Selector="^.Button.DockRight:left/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessTop}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusTop}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessTop}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusTop}" />
         </Style>
 
         <Style Selector="^.Button.DockRight:bottom/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessLeft}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusLeft}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessLeft}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusLeft}" />
         </Style>
 
         <Style Selector="^.Button.DockRight:top/template/Border#PART_Border">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarItemBorderThicknessRight}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadiusRight}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarItemBorderThicknessRight}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadiusRight}" />
         </Style>
         <!-- End Border For Dock = Right -->
 
@@ -1508,8 +1414,8 @@
         <Style Selector="^/template/Border#PART_Border">
             <Setter Property="IsHitTestVisible" Value="False" />
             <Setter Property="Background" Value="{DynamicResource Fill/Neutral/Primary/Enabled}" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarItemDragPopupPadding}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarItemDragPopupPadding}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/On Tertiary/Strong}" />
             <Setter Property="BorderThickness" Value="1" />
         </Style>
@@ -1670,8 +1576,8 @@
     </ControlTheme>
 
     <ControlTheme x:Key="{x:Type mxti:ToolbarCustomizationButton}" TargetType="mxti:ToolbarCustomizationButton" BasedOn="{StaticResource ToolbarItemBase}">
-        <Setter Property="MinWidth" Value="16" />
-        <Setter Property="MinHeight" Value="16" />
+        <Setter Property="MinWidth" Value="{DynamicResource ToolbarCustomizationButtonMinSize}" />
+        <Setter Property="MinHeight" Value="{DynamicResource ToolbarCustomizationButtonMinSize}" />
         <Setter Property="Template">
             <ControlTemplate>
                 <mxti:ToolbarItemLayoutPanel x:Name="PART_LayoutPanel" Classes="Button"
@@ -1691,9 +1597,9 @@
         <Style Selector="^/template/Border#PART_Border">
             <Setter Property="HorizontalAlignment" Value="Stretch" />
             <Setter Property="VerticalAlignment" Value="Stretch" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarItemGlyphMargin}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarItemGlyphMargin}" />
             <Setter Property="Background" Value="Transparent" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadius}" />
         </Style>
     </ControlTheme>
 
@@ -1801,8 +1707,8 @@
     <ControlTheme x:Key="{x:Type mxt:ToolbarContainerControl}" TargetType="mxt:ToolbarContainerControl">
         <Setter Property="Background" Value="{DynamicResource Fill/Neutral/Primary/Enabled}" />
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/On Primary/Medium}" />
-        <Setter Property="BorderThickness" Value="{StaticResource ToolbarContainerBorderThicknessBottom}" />
-        <Setter Property="Padding" Value="{StaticResource ToolbarContainerPaddingTop}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource ToolbarContainerBorderThicknessBottom}" />
+        <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPaddingTop}" />
         <Setter Property="Template">
             <ControlTemplate>
                 <Border x:Name="ToolbarContainerBorder">
@@ -1827,18 +1733,18 @@
         </Style>
 
         <Style Selector="^:left">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarContainerBorderThicknessRight}" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarContainerPaddingLeft}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarContainerBorderThicknessRight}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPaddingLeft}" />
         </Style>
 
         <Style Selector="^:right">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarContainerBorderThicknessLeft}" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarContainerPaddingRight}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarContainerBorderThicknessLeft}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPaddingRight}" />
         </Style>
 
         <Style Selector="^:bottom">
-            <Setter Property="BorderThickness" Value="{StaticResource ToolbarContainerBorderThicknessTop}" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarContainerPaddingBottom}" />
+            <Setter Property="BorderThickness" Value="{DynamicResource ToolbarContainerBorderThicknessTop}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPaddingBottom}" />
         </Style>
 
         <Style Selector="^:empty">
@@ -1858,18 +1764,18 @@
 
         <Style Selector="^:standalone">
             <Setter Property="BorderThickness" Value="0" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarContainerPadding}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPadding}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
         </Style>
 
         <Style Selector="^:floating">
             <Setter Property="BorderThickness" Value="0" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarContainerPaddingFloating}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadiusBottom}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarContainerPaddingFloating}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadiusBottom}" />
         </Style>
 
         <Style Selector="^:floating:not(:no-shadow)">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadiusBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadiusBottom}" />
         </Style>
     </ControlTheme>
 
@@ -1901,7 +1807,7 @@
                             <ContentPresenter Grid.Column="1" Name="PART_ItemsPresenter">
                                 <ContentPresenter.Styles>
                                     <Style Selector=":is(mxe|BaseEditor)">
-                                        <Setter Property="MinHeight" Value="26" />
+                                        <Setter Property="MinHeight" Value="{DynamicResource ToolbarEditorMinHeight}" />
                                     </Style>
                                     <Style
                                         Selector=":is(mxe|TextEditor):activeMode:focus-within,
@@ -1976,8 +1882,8 @@
     </ControlTheme>
     
     <ControlTheme x:Key="{x:Type mxti:ToolbarControl}" TargetType="mxti:ToolbarControl">
-        <Setter Property="MinWidth" Value="6" />
-        <Setter Property="MinHeight" Value="6" />
+        <Setter Property="MinWidth" Value="{DynamicResource ToolbarControlMinSize}" />
+        <Setter Property="MinHeight" Value="{DynamicResource ToolbarControlMinSize}" />
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate>
@@ -1998,8 +1904,8 @@
         </Setter>
         
         <Style Selector="^:left,^:right">
-            <Setter Property="MinWidth" Value="6" />
-            <Setter Property="MinHeight" Value="6" />
+            <Setter Property="MinWidth" Value="{DynamicResource ToolbarControlMinSize}" />
+            <Setter Property="MinHeight" Value="{DynamicResource ToolbarControlMinSize}" />
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate>
@@ -2037,8 +1943,8 @@
         
         <Style Selector="^/template/Border#PART_Border">
             <Setter Property="Margin" Value="2" />
-            <Setter Property="Padding" Value="{StaticResource ToolbarItemGlyphMargin}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadius}" />
+            <Setter Property="Padding" Value="{DynamicResource ToolbarItemGlyphMargin}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadius}" />
             <Setter Property="Background" Value="Transparent" />
         </Style>
 
@@ -2057,7 +1963,7 @@
 
     <ControlTheme x:Key="{x:Type mxti:ScrollButton}" TargetType="mxti:ScrollButton">
         <Style Selector="^/template/Border#PART_Border">
-            <Setter Property="Padding" Value="{StaticResource PopupMenuScrollButtonPadding}" />
+            <Setter Property="Padding" Value="{DynamicResource PopupMenuScrollButtonPadding}" />
             <Setter Property="Background" Value="{DynamicResource Fill/Neutral/Primary/Enabled}" />
         </Style>
 
@@ -2070,7 +1976,7 @@
         </Style>
 
         <Style Selector="^#PART_ScrollUpButton/template/Border#PART_Border">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadiusTop}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadiusTop}" />
         </Style>
 
         <Style Selector="^.WithHeader#PART_ScrollUpButton/template/Border#PART_Border">
@@ -2078,7 +1984,7 @@
         </Style>
 
         <Style Selector="^#PART_ScrollDownButton/template/Border#PART_Border">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadiusBottom}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadiusBottom}" />
         </Style>
 
         <Style Selector="^#PART_ScrollUpButton">
@@ -2148,7 +2054,7 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate>
-                        <Border Background="Transparent" CornerRadius="{StaticResource ToolbarCornerRadiusLeft}" HorizontalAlignment="Stretch"
+                        <Border Background="Transparent" CornerRadius="{DynamicResource ToolbarCornerRadiusLeft}" HorizontalAlignment="Stretch"
                                 VerticalAlignment="Stretch" />
                     </ControlTemplate>
                 </Setter.Value>
@@ -2164,8 +2070,8 @@
                     <controls:ShadowControl x:Name="PART_PopupShadow">
                         <controls:ShadowControl.Styles>
                             <Style Selector=":is(mxe|BaseEditor)">
-                                <Setter Property="MinHeight" Value="24" />
-                                <Setter Property="Padding" Value="{StaticResource EditorContentPaddingInPopupMenu}" />
+                                <Setter Property="MinHeight" Value="{DynamicResource ToolbarPopupEditorMinHeight}" />
+                                <Setter Property="Padding" Value="{DynamicResource EditorContentPaddingInPopupMenu}" />
                             </Style>
                             <Style
                                 Selector=":is(mxe|TextEditor):activeMode:focus-within,
@@ -2201,7 +2107,7 @@
             <Setter Property="BorderThickness" Value="{DynamicResource MxPopupMenuBorderThickness}" />
             <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Strong}" />
             <Setter Property="Background" Value="{DynamicResource Fill/Neutral/Primary/Enabled}" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarOuterCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarOuterCornerRadius}" />
         </Style>
         
         <Style Selector="^:no-shadow/template/Border#PART_Border">
@@ -2210,7 +2116,7 @@
         </Style>
 
         <Style Selector="^/template/controls|ShadowControl#PART_PopupShadow">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
         </Style>
         
         <Style Selector="^:no-shadow">
@@ -2229,7 +2135,7 @@
         
         <Style Selector="^/template/Border">
             <Setter Property="Padding" Value="4" />
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarItemCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarItemCornerRadius}" />
             <Setter Property="Background" Value="Transparent" />
         </Style>
 
@@ -2272,7 +2178,7 @@
         </Setter>
         
         <Style Selector="^/template/controls|ShadowControl#PART_PopupShadow">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarCornerRadius}" />
         </Style>
 
         <Style Selector="^/template/ContentPresenter">
@@ -2286,7 +2192,7 @@
         </Style>
     
         <Style Selector="^:not(:no-shadow)/template/Border#PART_Border">
-            <Setter Property="CornerRadius" Value="{StaticResource ToolbarOuterCornerRadius}" />
+            <Setter Property="CornerRadius" Value="{DynamicResource ToolbarOuterCornerRadius}" />
         </Style>
 
         <Style Selector="^:no-shadow">

@@ -14,6 +14,7 @@
                 <ResourceInclude Source="/Controls/StandardControls/CheckBox.axaml"/>
                 <ResourceInclude Source="/Controls/StandardControls/PathIcon.axaml" />
                 <ResourceInclude Source="/Controls/StandardControls/PopupRoot.axaml" />
+                <ResourceInclude Source="/Controls/StandardControls/OverlayPopupHost.axaml" />
                 <ResourceInclude Source="/Controls/StandardControls/ThemeVariantScope.axaml" />
                 <ResourceInclude Source="/Controls/StandardControls/MenuItem.axaml"/>
                 <ResourceInclude Source="/Controls/StandardControls/MenuScrollViewer.axaml" />

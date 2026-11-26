@@ -240,7 +240,14 @@
                                    Width="{Binding ImageWidth}"
                                    Height="{Binding ImageHeight}"
                                    IsVisible="{Binding ShowImage}"
-                                   VerticalAlignment="Center"/>
+                                   VerticalAlignment="Center">
+                                <Image.Stretch>
+                                    <MultiBinding Converter="{mxev:EnumMemberInfoStretchConverter}" ConverterParameter="Uniform">
+                                        <Binding Path="ImageWidth"/>
+                                        <Binding Path="ImageHeight"/>
+                                    </MultiBinding>
+                                </Image.Stretch>
+                            </Image>
                             <Border DockPanel.Dock="Left"
                                     Height="{Binding ImageHeight}"
                                     Width="{StaticResource EnumItemTemplateElementSpacing}">

@@ -48,7 +48,6 @@
     </Template>
 
     <ControlTheme x:Key="GroupPanelTextTheme" TargetType="TextBlock">
-        <Setter Property="FontSize" Value="12" />
         <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Disabled}" />
     </ControlTheme>
 
@@ -209,6 +208,8 @@
     <ControlTheme x:Key="{x:Type mxdg:DataGridControl}" TargetType="mxdg:DataGridControl">
         <Setter Property="HeaderPanelMinHeight" Value="{DynamicResource DataControlHeaderPanelMinHeight}" />
         <Setter Property="RowMinHeight" Value="{DynamicResource DataControlRowMinHeight}" />
+        <Setter Property="TotalSummaryPanelMinHeight" Value="{DynamicResource DataControlTotalSummaryPanelMinHeight}" />
+        <Setter Property="GroupSummaryRowMinHeight" Value="{DynamicResource DataControlGroupSummaryRowMinHeight}" />
         <Setter Property="RowLevelIndent" Value="22" />
         <Setter Property="Focusable" Value="True" />
         <Setter Property="FocusAdorner" Value="{x:Null}" />
@@ -293,7 +294,6 @@
     </ControlTheme>
 
     <ControlTheme x:Key="{x:Type mxdgv:DataGridGroupRowControl}" TargetType="mxdgv:DataGridGroupRowControl">
-        <Setter Property="FontSize" Value="12"/>
         <Setter Property="Background" Value="Transparent" />
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Primary}" />
@@ -373,6 +373,41 @@
 
         <Style Selector="^[IsHorizontalLineVisible=true] /template/ Border#RowBorder">
             <Setter Property="BorderThickness" Value="0,0,0,1" />
+        </Style>
+    </ControlTheme>
+
+    <ControlTheme x:Key="{x:Type mxdgv:DataGridGroupFooterRowControl}" TargetType="mxdgv:DataGridGroupFooterRowControl">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+        <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Secondary}" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <DockPanel>
+                    <mxdcv:RowIndicatorControl x:Name="PART_RowIndicator" IsVisible="{Binding $parent[mxdg:DataGridControl].ShowRowIndicator}"
+                                               Width="{Binding $parent[mxdg:DataGridControl].RowIndicatorWidth}" BorderThickness="0,0,1,0"/>
+
+                    <Border x:Name="RowBorder" BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}" BorderThickness="{TemplateBinding BorderThickness}">
+                        <Border.Padding>
+                            <MultiBinding Converter="{mxdgv:LevelAndIndentToThicknessConverter}">
+                                <Binding Path="Level" RelativeSource="{RelativeSource TemplatedParent}" />
+                                <Binding Path="LevelIndent" RelativeSource="{RelativeSource TemplatedParent}" />
+                            </MultiBinding>
+                        </Border.Padding>
+                        <mxdcv:GroupFooterPanel x:Name="PART_SummaryPanel" />
+                    </Border>
+                </DockPanel>
+            </ControlTemplate>
+        </Setter>
+
+        <Style Selector="^[IsHorizontalLineVisible=false][IsTop=true][IsBottom=true]">
+            <Setter Property="BorderThickness" Value="0,1,0,1" />
+        </Style>
+        <Style Selector="^[IsHorizontalLineVisible=false][IsTop=true][IsBottom=false]">
+            <Setter Property="BorderThickness" Value="0,1,0,0" />
+        </Style>
+        <Style Selector="^[IsHorizontalLineVisible=false][IsTop=false][IsBottom=false]">
+            <Setter Property="BorderThickness" Value="0" />
         </Style>
     </ControlTheme>
 

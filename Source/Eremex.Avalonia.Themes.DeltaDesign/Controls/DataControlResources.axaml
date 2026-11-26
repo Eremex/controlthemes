@@ -13,7 +13,6 @@
                     xmlns:internal="clr-namespace:Eremex.AvaloniaUI.Controls.Internal;assembly=Eremex.Avalonia.Controls"
                     xmlns:mxdgv="clr-namespace:Eremex.AvaloniaUI.Controls.DataGrid.Visuals;assembly=Eremex.Avalonia.Controls">
 
-    <x:Double x:Key="ColumnHeaderFontSize">12</x:Double>
     <x:Double x:Key="SearchPanelEditorMinWidth">250</x:Double>
 
     <StreamGeometry x:Key="DataControlCollapsedChevron">M0.646447 0.146447C0.841709 -0.0488155 1.15829 -0.0488155 1.35355 0.146447L5.85355 4.64645C6.04882 4.84171 6.04882 5.15829 5.85355 5.35355L1.35355 9.85355C1.15829 10.0488 0.841709 10.0488 0.646447 9.85355C0.451184 9.65829 0.451184 9.34171 0.646447 9.14645L4.79289 5L0.646447 0.853553C0.451184 0.658291 0.451184 0.341709 0.646447 0.146447Z</StreamGeometry>
@@ -78,13 +77,23 @@
         </Setter>
     </ControlTheme>
 
+    <ControlTheme x:Key="{x:Type mxdcv:GroupFooterPanel}" TargetType="mxdcv:GroupFooterPanel">
+        <Setter Property="MinHeight" Value="{DynamicResource EditorMinHeight}" />
+        <Setter Property="FixedSeparatorTemplate">
+            <Setter.Value>
+                <DataTemplate>
+                    <Border Background="{DynamicResource Outline/Neutral/Transparent/Medium}" Margin="0,0,0,-1"/>
+                </DataTemplate>
+            </Setter.Value>
+        </Setter>
+    </ControlTheme>
+
     <ControlTheme x:Key="{x:Type mxdcv:ColumnHeaderControl}" TargetType="mxdcv:ColumnHeaderControl">
         <Setter Property="Background" Value="Transparent"/>
         <Setter Property="Padding" Value="{DynamicResource DataControlColumnHeaderPadding}" />
         <Setter Property="Focusable" Value="False" />
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         <Setter Property="Foreground" Value="{DynamicResource	Text/Neutral/Secondary}" />
-        <Setter Property="FontSize" Value="{StaticResource ColumnHeaderFontSize}" />
         <Setter Property="ToolTip.Tip" Value="{Binding HeaderToolTip}" />
         <Setter Property="Template">
             <ControlTemplate>
@@ -227,7 +236,6 @@
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         <Setter Property="BorderThickness" Value="0,1,0,0" />
         <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Secondary}" />
-        <Setter Property="FontSize" Value="{StaticResource ColumnHeaderFontSize}" />
         <Setter Property="ToolTip.Tip" Value="{Binding HeaderToolTip}" />
         <Setter Property="Template">
             <ControlTemplate>
@@ -719,7 +727,6 @@
         <Setter Property="Focusable" Value="False" />
         <Setter Property="BorderBrush" Value="{DynamicResource Outline/Neutral/Transparent/Medium}" />
         <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Secondary}" />
-        <Setter Property="FontSize" Value="{StaticResource ColumnHeaderFontSize}" />
         <Setter Property="Template">
             <ControlTemplate>
                 <Border x:Name="FooterBorder" 
@@ -759,6 +766,9 @@
         </Style>
 
     </ControlTheme>
+
+    <ControlTheme x:Key="{x:Type mxdcv:GroupFooterCellControl}" TargetType="mxdcv:GroupFooterCellControl" BasedOn="{StaticResource {x:Type mxdcv:FooterCellControl}}" />
+
 
 
     <ControlTheme x:Key="{x:Type mxdcv:FooterCellComboBoxEditor}" TargetType="mxdcv:FooterCellComboBoxEditor" BasedOn="{StaticResource {x:Type mxe:ComboBoxEditor}}">

@@ -3,21 +3,25 @@
         xmlns:internal="clr-namespace:Eremex.AvaloniaUI.Controls.Internal;assembly=Eremex.Avalonia.Controls"
         xmlns:controls="clr-namespace:Eremex.AvaloniaUI.Controls;assembly=Eremex.Avalonia.Controls"
         xmlns:other="clr-namespace:Eremex.AvaloniaUI.Icons.Other;assembly=Eremex.Avalonia.Icons"
-        xmlns:localization="clr-namespace:Eremex.AvaloniaUI.Controls.Localization;assembly=Eremex.Avalonia.Controls">
+        xmlns:localization="clr-namespace:Eremex.AvaloniaUI.Controls.Localization;assembly=Eremex.Avalonia.Controls"
+        xmlns:mx="https://schemas.eremexcontrols.net/avalonia">
     <ControlTheme x:Key="{x:Type controls:MxTabItem}" TargetType="controls:MxTabItem">
         <Setter Property="Foreground" Value="{DynamicResource Text/Neutral/Secondary}"></Setter>
         <Setter Property="Background" Value="Transparent"></Setter>
+        <Setter Property="TextBlock.TextTrimming" Value="CharacterEllipsis"/>
+        <Setter Property="mx:TextBlockHelper.ShowTooltipWhenTrimming" Value="True"/>
         <Setter Property="FontSize" Value="{DynamicResource MxTabItemFontSize}"></Setter>
 	    <Setter Property="Template">
             <ControlTemplate>
-                <Grid>
+                <!-- Hover changes the rounded border, but the tab must keep a stable hit area. -->
+                <Grid Background="Transparent">
                     <Border Name="PART_LayoutRoot"
                             Background="{TemplateBinding Background}"
                             BorderBrush="{TemplateBinding BorderBrush}"
                             BorderThickness="{TemplateBinding BorderThickness}"
                             CornerRadius="{TemplateBinding CornerRadius}"
                             ClipToBounds="True">
-                        <DockPanel x:Name="PART_ContentPanel" 
+                        <DockPanel x:Name="PART_ContentPanel"
                                    Margin="{TemplateBinding Padding}">
                             <Button x:Name="PART_CloseButton"
                                     Classes="TabControlButton TabItemButton"
@@ -30,17 +34,28 @@
                             <LayoutTransformControl x:Name="PART_TransformControl"
                                                     HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                                                     VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
-                                <Grid ColumnDefinitions="Auto *">
+                                <internal:TabHeaderPanel>
                                     <Image Source="{TemplateBinding Glyph}"
                                            x:Name="PART_Image"
                                            IsVisible="{TemplateBinding Glyph, Converter={x:Static ObjectConverters.IsNotNull}}"
                                            Width="{Binding GlyphSize.Width, RelativeSource={RelativeSource TemplatedParent}}"
-                                           Height="{Binding GlyphSize.Height, RelativeSource={RelativeSource TemplatedParent}}"/>
+                                           Height="{Binding GlyphSize.Height, RelativeSource={RelativeSource TemplatedParent}}"
+                                           VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
                                     <ContentPresenter Name="PART_ContentPresenter"
-                                                      Grid.Column="1"
                                                       Content="{TemplateBinding Header}"
-                                                      ContentTemplate="{TemplateBinding HeaderTemplate}" />
-                                </Grid>
+                                                      ContentTemplate="{TemplateBinding HeaderTemplate}"
+                                                      TextTrimming="{TemplateBinding TextBlock.TextTrimming}"
+                                                      mx:TextBlockHelper.ShowTooltipWhenTrimming="{TemplateBinding mx:TextBlockHelper.ShowTooltipWhenTrimming}"
+                                                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
+                                        <ContentPresenter.Styles>
+                                            <Style Selector="TextBlock">
+                                                <Setter Property="TextTrimming" Value="{Binding TextTrimming, ElementName=PART_ContentPresenter}"/>
+                                                <Setter Property="mx:TextBlockHelper.ShowTooltipWhenTrimming" Value="{Binding (mx:TextBlockHelper.ShowTooltipWhenTrimming), ElementName=PART_ContentPresenter}"/>
+                                            </Style>
+                                        </ContentPresenter.Styles>
+                                    </ContentPresenter>
+                                    
+                                </internal:TabHeaderPanel>
                             </LayoutTransformControl>
                         </DockPanel>
                     </Border>
@@ -179,7 +194,7 @@
 	        <Setter Property="HorizontalAlignment" Value="Right"></Setter>
 	        <Setter Property="Margin" Value="0 0 -3 0"></Setter>
         </Style>
-        
+
         <!-- left -->
         <Style Selector="^:left:not(:selected)">
 	        <Setter Property="Margin" Value="{DynamicResource TabItem/Left/Margin}"></Setter>
@@ -381,12 +396,7 @@
             <Setter Property="HorizontalAlignment" Value="Left"></Setter>
             <Setter Property="Margin" Value="0 0 0 -3"></Setter>
         </Style>
-        
-        <!-- Stretch -->
-        <Style Selector="^[TabStripLayoutType=Stretch] /template/ ContentPresenter">
-            <Setter Property="TextTrimming" Value="CharacterEllipsis"></Setter>
-        </Style>
-        
+
         <!-- Light RenderMode -->
         <Style Selector="^:light">
             <Setter Property="CornerRadius" Value="0" />

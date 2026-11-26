@@ -2,22 +2,26 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                     xmlns:controls="clr-namespace:Eremex.AvaloniaUI.Controls;assembly=Eremex.Avalonia.Controls">
     <!-- Add Resources Here -->
+    <Thickness x:Key="MxLargeShadowMargin">30</Thickness>
+    <Thickness x:Key="MxSmallShadowMargin">10</Thickness>
+    <Thickness x:Key="MxExtraSmallShadowMargin">3</Thickness>
+
     <ControlTemplate x:Key="MxLargeShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
         <Grid>
-            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #06000000" Margin="30" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 1.8 4.06 0 #09000000" Margin="30" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 4.56 10.9 0 #12000000" Margin="30" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 0 1 0 #52000000" Margin="30" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <ContentPresenter Margin="30" Content="{TemplateBinding Content}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #06000000" Margin="{DynamicResource MxLargeShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 1.8 4.06 0 #09000000" Margin="{DynamicResource MxLargeShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 4.56 10.9 0 #12000000" Margin="{DynamicResource MxLargeShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 0 1 0 #52000000" Margin="{DynamicResource MxLargeShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <ContentPresenter Margin="{DynamicResource MxLargeShadowMargin}" Content="{TemplateBinding Content}"/>
         </Grid>
     </ControlTemplate>
     <ControlTemplate x:Key="MxSmallShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
         <Grid >
-            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #06000000" Margin="10" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 1.8 4.06 0 #09000000" Margin="10" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 4.56 10.9 0 #12000000" Margin="10" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border IsHitTestVisible="False" BoxShadow="0 0 1 0 #52000000" Margin="10" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border Margin="10" 
+            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #06000000" Margin="{DynamicResource MxSmallShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 1.8 4.06 0 #09000000" Margin="{DynamicResource MxSmallShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 4.56 10.9 0 #12000000" Margin="{DynamicResource MxSmallShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border IsHitTestVisible="False" BoxShadow="0 0 1 0 #52000000" Margin="{DynamicResource MxSmallShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border Margin="{DynamicResource MxSmallShadowMargin}"
                     Background="{DynamicResource Fill/Neutral/Primary/Enabled}" 
                     BorderBrush="{DynamicResource Outline/Neutral/Transparent/Strong}"
                     BorderThickness="0" CornerRadius="{TemplateBinding CornerRadius}">
@@ -27,14 +31,23 @@
     </ControlTemplate>
     <ControlTemplate x:Key="MxExtraSmallShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
         <Grid >
-            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #52000000" Margin="3" CornerRadius="{TemplateBinding CornerRadius}"/>
-            <Border Margin="3" 
+            <Border IsHitTestVisible="False" BoxShadow="0 0.39 1.45 #52000000" Margin="{DynamicResource MxExtraSmallShadowMargin}" CornerRadius="{TemplateBinding CornerRadius}"/>
+            <Border Margin="{DynamicResource MxExtraSmallShadowMargin}"
                     Background="{DynamicResource Fill/Neutral/Primary/Enabled}" 
                     BorderBrush="{DynamicResource Outline/Neutral/Transparent/Strong}"
                     BorderThickness="0" CornerRadius="{TemplateBinding CornerRadius}">
                 <ContentPresenter Content="{TemplateBinding Content}"/>
             </Border>
         </Grid>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxSmallNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxSmallShadowMargin}"/>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxExtraSmallNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxExtraSmallShadowMargin}"/>
+    </ControlTemplate>
+    <ControlTemplate x:Key="MxLargeNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
+        <ContentPresenter Content="{TemplateBinding Content}" Margin="{DynamicResource MxLargeShadowMargin}"/>
     </ControlTemplate>
     <ControlTemplate x:Key="MxNoShadowTemplate" TargetType="{x:Type controls:ShadowControl}">
         <ContentPresenter Content="{TemplateBinding Content}"/>

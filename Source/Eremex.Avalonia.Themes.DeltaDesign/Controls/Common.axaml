@@ -201,4 +201,16 @@
     <Style Selector="controls|ShadowControl:no-shadow">
         <Setter Property="Template" Value="{DynamicResource MxNoShadowTemplate}" />
     </Style>
+
+    <Style Selector="controls|ShadowControl:no-shadow[ReserveShadowPadding=True]">
+        <Setter Property="Template" Value="{DynamicResource MxSmallNoShadowTemplate}" />
+    </Style>
+
+    <Style Selector="controls|ShadowControl.extrasmall:no-shadow[ReserveShadowPadding=True]">
+        <Setter Property="Template" Value="{DynamicResource MxExtraSmallNoShadowTemplate}" />
+    </Style>
+
+    <Style Selector="controls|ShadowControl.large:no-shadow[ReserveShadowPadding=True]">
+        <Setter Property="Template" Value="{DynamicResource MxLargeNoShadowTemplate}" />
+    </Style>
 </Styles>

@@ -76,7 +76,7 @@
                             IsVisible="{Binding ShowSeparator}"/>
                     
                     <Grid Grid.Row="1" ColumnDefinitions="Auto, *" MinHeight="{DynamicResource EditorMinHeight}">
-                        <ToggleButton VerticalAlignment="Stretch" IsChecked="{Binding Path=IsExpanded}" Margin="8,0,6,0">
+                        <ToggleButton VerticalAlignment="Stretch" IsChecked="{Binding Path=IsExpanded}" Width="12" Margin="8,0,6,0">
                             <ToggleButton.Template>
                                 <ControlTemplate>
                                     <Border Background="Transparent">
